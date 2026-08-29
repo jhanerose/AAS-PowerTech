@@ -54,6 +54,7 @@ h1, h2, h3, h4, h5, h6 {
   margin: 0 0 0.5em;
   line-height: 1.1;
   color: var(--navy);
+  text-wrap: balance;
 }
 
 h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); }
@@ -185,6 +186,7 @@ img, svg {
   background: var(--white);
   color: var(--navy);
   cursor: pointer;
+  touch-action: manipulation;
 }
 
 .nav__toggle[aria-expanded="true"] {
@@ -322,6 +324,7 @@ img, svg {
   border: none;
   border-radius: var(--radius-pill);
   cursor: pointer;
+  touch-action: manipulation;
   box-shadow: 0 4px 14px rgba(26, 26, 46, 0.12);
   transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
 }
