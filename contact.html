@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact AAS PowerTech — start your superpowered web project today.">
+  <meta name="theme-color" content="#FFF8FB">
+  <title>Contact | AAS PowerTech</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header__inner">
+      <a class="logo" href="index.html" aria-label="AAS PowerTech home">
+        <span class="logo__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="currentColor"/></svg>
+        </span>
+        AAS PowerTech
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><rect x="4" y="6" width="16" height="2" rx="1"/><rect x="4" y="11" width="16" height="2" rx="1"/><rect x="4" y="16" width="16" height="2" rx="1"/></svg>
+        </button>
+        <ul class="nav__list" id="nav-menu">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="about.html">About</a></li>
+          <li><a class="nav__link" href="services.html">Services</a></li>
+          <li><a class="nav__link" href="process.html">Process</a></li>
+          <li><a class="nav__link" href="team.html">Team</a></li>
+          <li><a class="nav__link" href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <div class="container hero__inner">
+        <h1 class="hero__title">Power Up Your Project</h1>
+        <p class="hero__subtitle">Ready to AASify your ideas?</p>
+        <p class="hero__tagline">Tell us what you need. We will bring the sugar, spice, and everything IT.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__header">
+          <h2>Send a Signal</h2>
+          <p>This is a static demo form. No message is sent to a server yet.</p>
+        </div>
+        <form class="form js-contact-form" novalidate>
+          <div class="form__group">
+            <label class="form__label" for="name">Name</label>
+            <input class="form__input" id="name" name="name" type="text" autocomplete="name" required placeholder="Your name">
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="email">Email</label>
+            <input class="form__input" id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="subject">Subject</label>
+            <input class="form__input" id="subject" name="subject" type="text" placeholder="Project inquiry">
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="message">Message</label>
+            <textarea class="form__textarea" id="message" name="message" required placeholder="Tell us about your project..."></textarea>
+          </div>
+          <button class="btn btn--primary" type="submit">Send Message</button>
+          <p class="form__status" id="form-status" role="status" aria-live="polite" tabindex="-1"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container text-center">
+        <h2>Prefer Email?</h2>
+        <p style="max-width: var(--max-text); margin: 0 auto 1.5rem;">Use the form above or reach out when a business email is set up. We will respond as soon as we can.</p>
+        <a class="btn btn--secondary" href="index.html">Back home</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="mb-0"><strong>AAS PowerTech</strong></p>
+      <p class="footer__copy">&copy; 2026 AAS PowerTech. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

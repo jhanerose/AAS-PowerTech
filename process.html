@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AAS PowerTech delivery process and interactive SDLC RACI matrix.">
+  <meta name="theme-color" content="#FFF8FB">
+  <title>Process | AAS PowerTech</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/raci.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header__inner">
+      <a class="logo" href="index.html" aria-label="AAS PowerTech home">
+        <span class="logo__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="currentColor"/></svg>
+        </span>
+        AAS PowerTech
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><rect x="4" y="6" width="16" height="2" rx="1"/><rect x="4" y="11" width="16" height="2" rx="1"/><rect x="4" y="16" width="16" height="2" rx="1"/></svg>
+        </button>
+        <ul class="nav__list" id="nav-menu">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="about.html">About</a></li>
+          <li><a class="nav__link" href="services.html">Services</a></li>
+          <li><a class="nav__link" href="process.html" aria-current="page">Process</a></li>
+          <li><a class="nav__link" href="team.html">Team</a></li>
+          <li><a class="nav__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <div class="container hero__inner">
+        <h1 class="hero__title">Our Superpowered Process</h1>
+        <p class="hero__subtitle">From idea to launch and beyond</p>
+        <p class="hero__tagline">A clear SDLC flow plus an interactive RACI matrix so you always know who does what.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__header">
+          <h2>SDLC at AAS PowerTech</h2>
+          <p>Seven phases, one mission: save your business from digital chaos.</p>
+        </div>
+        <ol class="sdlc">
+          <li class="sdlc__step">1. Planning</li>
+          <li class="sdlc__step">2. Requirements Analysis</li>
+          <li class="sdlc__step">3. Design</li>
+          <li class="sdlc__step">4. Implementation</li>
+          <li class="sdlc__step">5. Testing</li>
+          <li class="sdlc__step">6. Deployment</li>
+          <li class="sdlc__step">7. Maintenance</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section__header">
+          <h2>Interactive RACI Matrix</h2>
+          <p>Tap any cell to cycle through R, A, C, I, or blank. Use the reset button to return to our default AAS PowerTech model.</p>
+        </div>
+        <div class="raci__legend">
+          <span class="r"><strong>R:</strong> Responsible</span>
+          <span class="a"><strong>A:</strong> Accountable</span>
+          <span class="c"><strong>C:</strong> Consulted</span>
+          <span class="i"><strong>I:</strong> Informed</span>
+        </div>
+        <button class="btn btn--secondary js-raci-reset" type="button">Reset to AAS PowerTech Default</button>
+        <div class="raci mt-1" role="region" aria-label="RACI matrix, scrollable" tabindex="0">
+          <table class="js-raci-table">
+            <thead>
+              <tr>
+                <th scope="col">Role / Phase</th>
+                <th scope="col">Planning</th>
+                <th scope="col">Requirements</th>
+                <th scope="col">Design</th>
+                <th scope="col">Implementation</th>
+                <th scope="col">Testing</th>
+                <th scope="col">Deployment</th>
+                <th scope="col">Maintenance</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Project Lead</th><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td></tr>
+              <tr><th scope="row">Client</th><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td></tr>
+              <tr><th scope="row">UI/UX Designer</th><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td></tr>
+              <tr><th scope="row">Developer</th><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td></tr>
+              <tr><th scope="row">QA/Tester</th><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td></tr>
+              <tr><th scope="row">DevOps/Systems Engineer</th><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td><td><button class="raci__btn" type="button" data-value="">·</button></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>RACI Definitions</h3>
+        <dl>
+          <dt><strong>R:</strong> Responsible</dt>
+          <dd>The role that does the work to complete the task.</dd>
+          <dt><strong>A:</strong> Accountable</dt>
+          <dd>The role that owns the result and makes the final decision.</dd>
+          <dt><strong>C:</strong> Consulted</dt>
+          <dd>The role that gives input before the work is done or a decision is made.</dd>
+          <dt><strong>I:</strong> Informed</dt>
+          <dd>The role that is kept up to date on progress and outcomes.</dd>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="mb-0"><strong>AAS PowerTech</strong></p>
+      <p class="footer__copy">&copy; 2026 AAS PowerTech. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
